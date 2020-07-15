@@ -4,7 +4,7 @@
 * The app must grant the `android.permission.INTERNET` permission.
 ## Integration
 To use the Rewarding SDK, you need to copy the `.aar` file into your app's library directory. Just like this:  
-![image](uploads/72bcd9ba714f5550aa701a30304a197e/image.png)  
+![image](https://user-images.githubusercontent.com/5517483/87533374-cae9c980-c694-11ea-9762-294925955756.png)  
 Then, you need to add the following dependency to your app's gradle build file:
 ```gradle
 dependencies {
@@ -16,7 +16,7 @@ Also, the app needs to apply some extra dependencies the SDK needs:
 apply from: 'helios_rewarding_sdk.gradle'
 ```
 This `helios_rewarding_sdk.gradle` is a file that needs to be placed into your app's gradle files, like this:  
-![image](uploads/ccd46e10a32c50f8f5564cd47dbf0b5f/image.png)  
+![image](https://user-images.githubusercontent.com/5517483/87533436-e523a780-c694-11ea-9fbb-301712d0aa70.png)  
 The file contains the following code:  
 ```gradle
 dependencies {
