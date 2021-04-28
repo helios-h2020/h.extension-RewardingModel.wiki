@@ -52,3 +52,10 @@ Helios users will collect Helios rewarding tokens through the performance of act
 * Platform development governance (voting on new features and product roadmap)
 
 For more information you can download  D4.4 Rewarding Strategies.
+
+## Wallet for HLO
+
+There is a decentralized application og Helios in the Bloomen wallet:
+* Bloomen wallet: https://play.google.com/store/apps/details?id=com.tempos21.bloomen&hl=es&gl=US
+* Helios dApp QR:
+![QR - Helios dApp](https://github.com/helios-h2020/h.extension-RewardingModel/blob/master/wiki-images/helios_qr.png?raw=true)
