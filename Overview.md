@@ -1,4 +1,4 @@
-## Helios: Decentralized Rewarding and Rating Model
+## Helios decentralized Rewarding and Rating Model
 ![Table - HLO distribution](https://github.com/helios-h2020/h.extension-RewardingModel/blob/master/wiki-images/table_hlo_distribution.png?raw=true)
 
 The main function of the decentralized reward system is to incentivize Helios users in the use of the platform. Users will be able to collect this incentive, in the form of a fungible token, and will be able to spend it for benefits within the platform (access to premium features, access to premium content, access to external services).
