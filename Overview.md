@@ -29,3 +29,26 @@ Hereafter, we present the main factors defined for the rewarding algorithms:
 The total contribution of a user in the Helios network for a Reward Period (initially set to 1 day) is the following:
 
 ![Formula - Total contribution](https://github.com/helios-h2020/h.extension-RewardingModel/blob/master/wiki-images/formula1.png?raw=true)
+
+The Relevance of this user is related to the whole contribution performed by the rest of the users in the network for a Reward Period:
+
+![Formula - Relevance](https://github.com/helios-h2020/h.extension-RewardingModel/blob/master/wiki-images/formula2.png?raw=true)
+
+The number of tokens available for distribution to contributors in each Rewarding Period (reward mining) is based on a pre-set calculation but it also depends on the number of active users contributing to the network:
+
+![Formula - Total amount](https://github.com/helios-h2020/h.extension-RewardingModel/blob/master/wiki-images/formula3.png?raw=true) ![Formula - Total amount](https://github.com/helios-h2020/h.extension-RewardingModel/blob/master/wiki-images/formula3.5.png?raw=true)
+
+Finally, the amount of Helios tokens that are transferred to each user’s wallet depend on the token production (reward mining) generated every Rewarding Period by Helios in the following way:
+
+![Formula - HLO](https://github.com/helios-h2020/h.extension-RewardingModel/blob/master/wiki-images/formula4.png?raw=true)
+
+## Utility of the Helios Token
+
+Helios users will collect Helios rewarding tokens through the performance of activities and actions that are tagged as rewardable. These tokens will be collected in their mobile applications within a wallet module that will store the balance of tokens and the capability to transfer a partial or total amount in exchange of benefits accessible to each use case. We describe initial token utilities that will be defined within the scope of the different contexts and use cases where this token may be spent:
+* Access to premium content
+* Access to external services as a discount on the final price
+* Content promotion
+* Promotional campaigns for external services
+* Platform development governance (voting on new features and product roadmap)
+
+For more information you can download  D4.4 Rewarding Strategies.
